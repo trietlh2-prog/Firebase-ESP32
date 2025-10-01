@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./style.css">
+        <title>Đèn</title>
+    </head>
+    <body>
+        <div class="container">
+        
+            <h1>Đo nhiệt độ, độ ẩm và bật tắt đèn qua ESP32 </h1>
+            <p>Nhiệt độ: <span id="Temp">27</span> </p>
+            <p>Độ ẩm: <span id="Hum">80</span> </p>
+
+            <div class="devices">
+                <div class="dev">
+                    <img id="light01" src="./img/light_bulb_off.png">
+                    <p>Đèn 01</p>
+                    <button id="light01_on">ON</button>
+                    <button id="light01_off">OFF</button>
+                </div>
+
+                <div class="dev">
+                    <img id="light02" src="./img/light_bulb_off.png">
+                    <p>Đèn 02</p>
+                    <button id="light02_on">ON</button>
+                    <button id="light02_off">OFF</button>
+                </div>
+                
+                <div class="dev">
+                    <img id="light03" src="./img/light_bulb_off.png">
+                    <p>Đèn 03</p>
+                    <button id="light03_on">ON</button>
+                    <button id="light03_off">OFF</button>
+                </div>
+
+                <div class="dev">
+                    <img id="light04" src="./img/light_bulb_off.png">
+                    <p>Đèn 04</p>
+                    <button id="light04_on">ON</button>
+                    <button id="light04_off">OFF</button>
+                </div>
+
+
+            </div>
+        </div>
+        <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+    <script src="./control.js"></script>
+    </body>
+</html>

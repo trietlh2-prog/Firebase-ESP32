@@ -1,0 +1,38 @@
+h1{
+    color: rgb(65, 160, 160);
+}
+
+.container{
+    text-align: center;
+    margin: 0 30% 0;
+    background-color: azure;
+}
+
+.container span{
+    color: red;
+}
+
+.container p{
+    font-weight: bold;
+}
+
+.devices{
+    background-color:rgb(211, 241, 255);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.dev img{
+    width: 80px;
+}
+
+.dev{
+    border: 2px dotted black;
+    flex: 40%;
+    border-radius: 12px;
+}
+
+button{
+    cursor: pointer;
+}
